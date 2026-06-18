@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name"> Diary App</string>
+    <string name="tab_page1">Select Date</string>
+    <string name="tab_page2">Write Entry</string>
+    <string name="tab_page3">Entries</string>
+    <string name="save_entry">Save</string>
+    <string name="clear_entry">Clear</string>
+    <string name="select_date">Select date</string>
+    <string name="no_entries">No diary entries yet.</string>
+    <string name="filterDate">Filter by Date</string>
+    <string name="clearFilter">Clear Filter</string>
+    <string name="searchDiary">Search diary...</string>
+</resources>
